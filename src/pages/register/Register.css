@@ -1,0 +1,105 @@
+body {
+  background-color: #111111 ;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  background-position: center;
+  font-family: Raleway, sans-serif;
+  color: #ffffff;
+}
+
+.register {
+  margin: 80px auto;
+  padding: 60px 70px;
+  max-width: 360px;
+  background-image: url(images/nagumo.jpg);
+  background-repeat: no-repeat,repeat;
+  background-position: center;
+  background-size: contain;
+
+  
+}
+  .register input {
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 14px 12px;
+    font-size: 16px;
+    border-radius: 2px; 
+    font-family: Raleway, sans-serif;
+  }
+
+.register input[type=text],
+.register input[type=password] {
+  border: 1px solid #c0c0c0;
+  transition: .2s;
+  border-radius: 10px;
+}
+
+.register input[type=text]:hover {
+  border-color: #000000;
+  outline: none;
+  transition: all .2s ease-in-out;
+} 
+
+.register input[type=submit] {
+  border: none;
+  background: #560505;
+  color: white;
+  font-weight: bold;  
+  transition: 0.2s;
+  margin: 20px 0px;
+  border-radius: 10px ;
+}
+
+.register input[type=submit]:hover {
+  background: #8A0303;  
+  cursor: pointer;
+}
+
+  .register h2 {
+    margin: 20px 0 0; 
+    color: #ffffff;
+    font-size: 28px;
+  }
+
+.register p {
+  margin-top: 10px;
+  margin-bottom: 30px;
+  
+}
+
+.links {
+  display: table;
+  width: 100%;  
+  box-sizing: border-box;
+  border-top: 1px solid #020202;
+  margin-bottom: 10px;
+}
+
+.links a {
+  display: table-cell;
+  padding-top: 10px;
+  cursor: pointer;
+}
+
+  .register h2,
+  .register p,
+  .register a {
+    text-align: center;    
+  }
+
+.register a {
+  text-decoration: none;  
+  font-size: .8em;
+}
+
+.register a:visited {
+  color: inherit;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}

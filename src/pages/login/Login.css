@@ -1,0 +1,102 @@
+body {
+  font-family: Raleway, sans-serif;
+  margin-top: 150px;
+ 
+  font-family: Raleway, sans-serif;
+  color: #ffffff;
+}
+
+.login {
+  margin: 80px auto;
+  padding: 60px 70px;
+  max-width: 360px;
+  box-shadow: 100px black;
+  background-image: url(images/nagumo.jpg);
+  background-repeat: no-repeat,repeat;
+  background-position: center;
+  background-size: contain;
+  
+}
+  .login input {
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 14px 12px;
+    font-size: 16px;
+    border-radius: 2px; 
+    font-family: Raleway, sans-serif;
+  }
+
+.login input[type=text],
+.login input[type=password] {
+  border: 1px solid #c0c0c0;
+  transition: .2s;
+  border-radius: 10px;
+}
+
+.login input[type=text]:hover {
+  border-color: #000000;
+  outline: none;
+  transition: all .2s ease-in-out;
+} 
+
+.login input[type=submit] {
+  border: none;
+  background: #560505;
+  color: #ffffff;
+  font-weight: bold;  
+  transition: 0.2s;
+  margin: 70px 0px;
+  border-radius: 10px;
+}
+
+.login input[type=submit]:hover {
+  background:#8A0303;
+  cursor: pointer;
+}
+
+  .login h2 {
+    margin: 20px 0 0; 
+    color: #ffffff;
+    font-size: 28px;
+    
+  }
+
+.login p {
+  margin: 20px;
+ 
+}
+
+.links {
+  display: table;
+  width: 100%;  
+  box-sizing: border-box;
+  border-top: 1px solid #c0c0c0;
+  margin-bottom: 10px;
+}
+
+.links a {
+  display: table-cell;
+  padding-top: 10px;
+  cursor: pointer;
+}
+
+  .login h2,
+  .login p,
+  .login a {
+    text-align: center;    
+  }
+
+.login a {
+  text-decoration: none;  
+  font-size: .8em;
+}
+
+.login a:visited {
+  color: inherit;
+}
+
+.login a:hover {
+  text-decoration: underline;
+}

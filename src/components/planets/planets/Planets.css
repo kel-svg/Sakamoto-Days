@@ -1,0 +1,153 @@
+.planets_section {
+  height: 800px;
+  background-color:#8A0303;
+  margin-top: 150px;
+}
+
+.tabButtons {
+  margin-bottom: 50px;
+  
+}
+
+.tabButtons button {
+
+  font-size: 18px;
+  padding: 10px 16px;
+  margin: 15px ;
+  margin-top: 50px;
+  border-radius: 6px;
+  background-color: #131212;
+  color: #d4d4d4;
+  transition: all 0.25s;
+  cursor: pointer;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  border:#961919;
+}
+
+.tabButtons button:hover {
+  background: #560505;
+ 
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  background:  radial-gradient(circle, rgba(138,3,3,1) 0%, rgba(19,18,18,1) 100%);
+  border-radius: 10px;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 20%;
+  margin-bottom: 10%;
+  
+  
+}
+
+.planet {
+  width: 275px;
+  margin-top:50%;
+  margin-bottom:50%;
+  height: 350px;
+  
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+  animation: planetEntrance 2s;
+}
+
+@keyframes planetEntrance {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.descriptions {
+  width: 500px;
+  margin-left: 50px;
+  overflow-x: hidden;
+  
+}
+
+.description_title {
+  font-size: 20px;
+  color: rgb(192, 192, 35);
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding-left: 0px;
+  text-align: left;
+  font-weight: bold;
+  animation: titleEntrance 1s;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.descriptions{
+  
+  border-radius: 7px;
+  padding: 20px 30px;
+  height: 375px;
+  width: 300px;
+  margin-top:120px;
+  margin-bottom:120px;
+  margin-right: 5px;
+
+}
+@keyframes titleEntrance {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.description_list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  
+}
+
+.description_list li {
+  padding: 8px 16px;
+  text-align: left;
+  font-size: 15px;
+  color: rgb(255, 255, 255);
+  opacity: 1;
+  animation: textEntrance 1s ease-out;
+  animation-fill-mode: backwards;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.description_list li:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.description_list li:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.description_list li:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes textEntrance {
+  0% {
+    transform: translatex(350px);
+    opacity: 0;
+  }
+
+  50% {
+    transform: translatex(40px);
+  }
+
+  100% {
+    transform: translatex(0);
+    opacity: 1;
+  }
+}
+
+.description_list li:last-child {
+  border-bottom: none;
+}
